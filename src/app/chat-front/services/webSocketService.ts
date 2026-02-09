@@ -14,7 +14,7 @@ export class WebSocketService {
 
   connect(token:string){
     this.socket?.removeAllListeners()
-    this.socket = io('http://localhost:3000', {
+    this.socket = io('https://nest-teslo-seconddb.onrender.com', {
       extraHeaders: {
         authentication:token
       }
